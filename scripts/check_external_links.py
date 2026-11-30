@@ -24,9 +24,9 @@ USER_AGENT = "BensariKnowledgeLinkChecker/1.0 (+https://github.com/tombensariwor
 
 
 def source_files() -> list[Path]:
-    return sorted(path for path in ROOT.rglob("*.md")
+    return sorted(path for path in list(ROOT.rglob("*.md")) + list(ROOT.rglob("llms.txt"))
                   if not any(part in {".git", "_site", "vendor", ".jekyll-cache"}
-                             for part in path.relative_to(ROOT).parts)) + [ROOT / "llms.txt"]
+                             for part in path.relative_to(ROOT).parts))
 
 
 def links_by_source() -> dict[str, list[str]]:
@@ -60,19 +60,19 @@ def check(url: str, timeout: float, retries: int) -> tuple[str, str]:
             except HTTPError as exc:
                 status = int(exc.code)
                 last_detail = f"HTTP {status}"
+                if method == "HEAD" and status not in {401, 429}:
+                    continue
                 if status in HARD_FAILURES:
-                    if method == "HEAD":
-                        continue
                     return "failed", last_detail
                 if status in SOFT_STATUSES:
                     return "warning", last_detail
-                if method == "HEAD" and status in {405, 501}:
-                    continue
                 if 500 <= status < 600:
                     break
                 return "warning", last_detail
             except (URLError, TimeoutError, socket.timeout) as exc:
                 last_detail = str(getattr(exc, "reason", exc))
+                if method == "HEAD":
+                    continue
                 break
         if attempt < retries:
             time.sleep(1.5 * (attempt + 1))

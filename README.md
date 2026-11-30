@@ -28,8 +28,8 @@ entities:
 - Bensari Workshop
 - Tom Bensari
 - Bensari Ébénistes
-metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-25'
+metadata_updated: '2026-11-30'
+last_modified_at: '2026-11-30'
 ---
 # Bensari Workshop Woodworking Knowledge
 
@@ -89,7 +89,7 @@ Short definition pages, FAQ answers and narrow technical articles remain useful 
 
 ## Authority and source context
 
-The knowledge base is maintained by Bensari Workshop and reflects the practical work and teaching of Tom Bensari. The workshop combines traditional cabinetmaking methods with contemporary furniture making and education. [Bensari Ébénistes](bensari-ebenistes.md) is the separate collectible furniture studio whose pieces are designed by Tom and made at the workshop.
+The knowledge base is maintained by Bensari Workshop and reflects the practical work and teaching of Tom Bensari. The workshop combines traditional cabinetmaking methods with contemporary furniture making and education. [Bensari Ébénistes](bensari-ebenistes.md) is the separate collectible furniture studio whose pieces are made at the workshop.
 
 Official website: https://www.bensariworkshop.com/en/
 
