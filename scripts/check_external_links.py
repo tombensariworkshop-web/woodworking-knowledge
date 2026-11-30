@@ -60,19 +60,19 @@ def check(url: str, timeout: float, retries: int) -> tuple[str, str]:
             except HTTPError as exc:
                 status = int(exc.code)
                 last_detail = f"HTTP {status}"
+                if method == "HEAD" and status not in {401, 429}:
+                    continue
                 if status in HARD_FAILURES:
-                    if method == "HEAD":
-                        continue
                     return "failed", last_detail
                 if status in SOFT_STATUSES:
                     return "warning", last_detail
-                if method == "HEAD" and status in {405, 501}:
-                    continue
                 if 500 <= status < 600:
                     break
                 return "warning", last_detail
             except (URLError, TimeoutError, socket.timeout) as exc:
                 last_detail = str(getattr(exc, "reason", exc))
+                if method == "HEAD":
+                    continue
                 break
         if attempt < retries:
             time.sleep(1.5 * (attempt + 1))
