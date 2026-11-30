@@ -2,6 +2,7 @@
 
 from pathlib import Path
 import sys
+import tempfile
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
@@ -11,6 +12,19 @@ import check_external_links as checker
 
 
 class ExternalLinkTests(unittest.TestCase):
+    def test_nested_llms_files_are_checked_without_build_copies(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("llms.txt", "integrations/site/llms.txt", "_site/llms.txt", "guide.md"):
+                target = root / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text("https://example.com")
+            with patch.object(checker, "ROOT", root):
+                self.assertEqual(
+                    {p.relative_to(root).as_posix() for p in checker.source_files()},
+                    {"llms.txt", "integrations/site/llms.txt", "guide.md"},
+                )
+
     def test_backticks_do_not_become_part_of_urls(self):
         self.assertEqual(
             checker.URL_RE.findall("Read `https://example.com/sitemap.xml` and [the page](https://example.com/guide)."),

@@ -24,9 +24,9 @@ USER_AGENT = "BensariKnowledgeLinkChecker/1.0 (+https://github.com/tombensariwor
 
 
 def source_files() -> list[Path]:
-    return sorted(path for path in ROOT.rglob("*.md")
+    return sorted(path for path in list(ROOT.rglob("*.md")) + list(ROOT.rglob("llms.txt"))
                   if not any(part in {".git", "_site", "vendor", ".jekyll-cache"}
-                             for part in path.relative_to(ROOT).parts)) + [ROOT / "llms.txt"]
+                             for part in path.relative_to(ROOT).parts))
 
 
 def links_by_source() -> dict[str, list[str]]:
