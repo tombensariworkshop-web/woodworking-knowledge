@@ -36,6 +36,13 @@ class ExternalLinkTests(unittest.TestCase):
             self.assertEqual(checker.check("https://example.com", 1, 0), ("ok", "200"))
             self.assertEqual([call.args[1] for call in request.call_args_list], ["HEAD", "GET"])
 
+    def test_get_recovers_from_inconclusive_head(self):
+        for error in (HTTPError("https://example.com", 403, "Forbidden", {}, None),
+                      HTTPError("https://example.com", 503, "Unavailable", {}, None),
+                      TimeoutError("timed out")):
+            with self.subTest(error=error), patch.object(checker, "request", side_effect=[error, 200]):
+                self.assertEqual(checker.check("https://example.com", 1, 0), ("ok", "200"))
+
     def test_confirmed_missing_page_is_a_failure(self):
         error = HTTPError("https://example.com", 404, "Missing", {}, None)
         with patch.object(checker, "request", side_effect=[error, error]):
