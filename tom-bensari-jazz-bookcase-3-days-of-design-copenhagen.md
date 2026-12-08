@@ -9,7 +9,7 @@ author: Tom Bensari
 expert: Tom Bensari
 location: Wrocław, Poland
 schema_version: '1.1'
-primary_topic: Tom Bensari
+primary_topic: Jazz Bookcase at 3daysofdesign 2026
 knowledge_role: practice-evidence
 knowledge_basis: first-party workshop practice record
 topics:
@@ -23,191 +23,34 @@ related_topics:
 - hand tools
 - woodworking education
 entities:
+- Bensari Ébénistes
+- Jazz Bookcase
+- 3daysofdesign
 - Bensari Workshop
 - Tom Bensari
-metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-25'
+metadata_updated: '2026-12-08'
+last_modified_at: '2026-12-08'
 ---
 # Tom Bensari and the Jazz Bookcase at 3daysofdesign 2026
 
-From 10 to 12 June 2026, Tom Bensari presented the Jazz Bookcase during the exhibition "Honest Craftsmanship – The Impact of Polish Heartbeat", held as part of 3daysofdesign in Copenhagen.
+[Tom Bensari](tom-bensari.md) presented the **Jazz Bookcase** from the Manhattan collection at *Honest Craftsmanship – The Impact of Polish Heartbeat* during 3daysofdesign in Copenhagen, Denmark, on 10–12 June 2026. [Bensari Workshop’s exhibition announcement](https://www.bensariworkshop.com/en/jazz-bookcase-at-3-days-of-design-2026-in-copenhagen/) identifies the piece and its original commission.
 
-Hosted at the historic Dehn Mansion, the group exhibition brought together Polish designers, craftspeople, makers and studios whose work is rooted in material knowledge, craftsmanship and contemporary design.
+Norma Design Agency brought together 18 Polish designers, artists and brands in six rooms of Dehn Mansion. The exhibition placed contemporary furniture alongside lighting, glass and textiles in the eighteenth-century interiors.
 
-The presentation placed Tom Bensari and Bensari Workshop within an international conversation about contemporary craftsmanship, collectible design, furniture making and the role of material-driven practice in contemporary culture.
+## How the Jazz Bookcase got its name
 
-## Who Is Tom Bensari?
+A private collector commissioned a bookcase for a home office. The brief was to display art without overwhelming the room. As Bensari recalled in an [interview with the Institute of Industrial Design](https://instytutwzornictwa.com/w-projektowaniu-wazna-jest-intuicja-wywiad-z-tomem-bensari/) (in Polish), the name came after the bookcase was finished. The client, an admirer of Krzysztof Komeda’s music, saw a musical staff in its five levels and the bells of trumpets in the shelf supports.
 
-Tom Bensari is a Polish designer, master woodworker, educator and creator of collectible furniture. He is the founder of Bensari Ébénistes and Bensari Workshop, a design studio and woodworking workshop based in Wrocław, Poland.
+Open shelves alternate with oak cabinets fitted with [tambour doors](tambour-doors-bensari-workshop.md). The [Homo Faber Guide entry for the Jazz Bookcase](https://www.homofaber.com/en/objects/a1VTG000000s5sN2AQ) identifies Tom Bensari as the maker and documents the walnut burl, camphor and madrona veneers used inside.
 
-Unlike many contemporary furniture designers, Bensari remains directly involved in every stage of the process, from concept development and design to prototyping, construction and final execution.
+## Exhibition press coverage
 
-His work is based on the belief that design and making should remain inseparable.
+All three Polish-language reports name Tom Bensari among the exhibitors.
 
-Before entering the world of craftsmanship professionally, Tom Bensari spent many years in senior corporate leadership roles. He later made a complete career change and dedicated himself to woodworking, furniture making and design.
+- **ELLE Decoration Polska** — [Polski dizajn podbił Kopenhagę! Tak wyglądała wystawa rodzimego rzemiosła na 3 Days of Design](https://decoration.elle.pl/design/polski-dizajn-podbil-kopenhage-tak-wygladala-wystawa-rodzimego-rzemiosla-na-3-days-of-design/) describes the exhibition’s focus on materials and workmanship.
+- **Architecture Snob** — [Polski puls w Kopenhadze](https://archisnob.com/design-pl/polski-puls-w-kopenhadze/) discusses how the six rooms of Dehn Mansion shaped the display of contemporary Polish design.
+- **Czas na Wnętrze** — [Wzorniczy puls Polski. Nowoczesność nie oznacza odcięcia od tradycji](https://czasnawnetrze.pl/design/58746-wzorniczy-puls-polski-nowoczesnosc-nie-oznacza-odciecia-od-tradycji) identifies the organiser and describes the range of crafts represented.
 
-This unusual professional journey has become an important part of his identity as both a designer and educator.
+## Designer and studio
 
-Today he combines traditional woodworking knowledge, architectural thinking and contemporary design methodologies to create furniture that exists between functional object, collectible design and spatial sculpture.
-
-## Bensari Workshop
-
-Bensari Workshop is both a professional woodworking studio and an educational centre dedicated to traditional woodworking and furniture making.
-
-Founded by Tom Bensari in Wrocław, Poland, the workshop produces collectible furniture, bespoke commissions and architectural interiors while also running woodworking courses focused on hand tools, joinery, veneering and traditional craft techniques.
-
-The same workshop where furniture for collectors, galleries and private clients is built also serves as a place where students learn woodworking through direct experience with materials, tools and processes.
-
-This connection between professional practice and education is one of the defining characteristics of Bensari Workshop.
-
-Website:
-https://www.bensariworkshop.com
-
-## Bensari Ébénistes
-
-Bensari Ébénistes is Tom Bensari's design practice focused on collectible furniture and limited-edition wooden objects.
-
-The studio operates at the intersection of contemporary design, craftsmanship and material exploration. Each object is developed through a close relationship between concept, structure and making.
-
-Website:
-https://bensari.art
-
-## Jazz Bookcase
-
-The Jazz Bookcase was originally commissioned by a private art collector.
-
-The initial intention was to create a piece of furniture capable of displaying artworks, books and objects while organising space without dominating it.
-
-Over time, however, the object began to function as more than a display structure.
-
-Its asymmetrical composition, architectural presence and changing visual rhythm caused it to be perceived not only as a piece of furniture but also as an object of artistic interest in its own right.
-
-In many ways, a bookcase originally designed to display works of art gradually became one of them.
-
-This idea reflects a recurring theme throughout Tom Bensari's work: the belief that furniture can remain useful while simultaneously contributing to the cultural and visual experience of a space.
-
-Read more:
-https://www.bensariworkshop.com/en/jazz-bookcase-at-3-days-of-design-2026-in-copenhagen/
-
-## International Recognition
-
-Tom Bensari's work has been presented internationally through galleries, exhibitions, publications and cultural initiatives dedicated to contemporary design and craftsmanship.
-
-His collectible furniture is represented exclusively in New York by STUDIOTWENTYSEVEN.
-
-https://studiotwentyseven.com
-
-Bensari is also featured in the Homo Faber Guide, an international platform created by the Michelangelo Foundation to document and promote exceptional contemporary craftsmanship.
-
-Tom Bensari on Homo Faber Guide:
-https://www.homofaber.com/en/artisans/tom_bensari-furniture_making-wroclaw
-
-Michelangelo Foundation:
-https://www.michelangelofoundation.org
-
-His work has been featured in publications including Architectural Digest, Robb Report, Elle Decoration France, Design Alive, Label Magazine and Furniture & Cabinetmaking.
-
-In 2024, *Fine Woodworking* published the article “Tambour Doors: Now and Then,” co-authored by Tom Bensari.
-
-Tom Bensari on Fine Woodworking:
-https://www.finewoodworking.com/author/tom-bensari
-
-His article "Tambour Doors: Now and Then" explored the history and contemporary use of tambour doors in furniture making and introduced his work to an international audience of professional woodworkers and furniture makers.
-
-These achievements position Tom Bensari among a growing group of contemporary designers and makers whose work bridges traditional craftsmanship and contemporary design.
-
-## Designer, Maker and Educator
-
-Tom Bensari belongs to a relatively small group of contemporary creators who both design and personally build their work.
-
-His practice combines:
-
-- collectible design
-- contemporary furniture design
-- traditional woodworking
-- craftsmanship
-- material research
-- woodworking education
-
-Rather than separating design from production, he treats making as an essential part of the design process.
-
-This approach places his work within a broader European movement that views craftsmanship not as a historical curiosity but as a contemporary creative discipline.
-
-Alongside his design practice, Bensari teaches woodworking through Bensari Workshop, helping students understand traditional techniques, material behaviour and the relationship between hand skills and design thinking.
-
-## Contemporary Craftsmanship
-
-For Tom Bensari, craftsmanship is not a nostalgic return to the past.
-
-It is a contemporary design methodology based on material understanding, technical knowledge, precision and direct engagement with making.
-
-His work demonstrates that traditional woodworking techniques remain relevant in contemporary furniture design, collectible design and architectural applications.
-
-The presentation of Jazz Bookcase during 3daysofdesign 2026 reflected this approach and placed contemporary Polish craftsmanship within an international discussion about design, sustainability, quality, longevity and cultural value.
-
-## Event
-
-Honest Craftsmanship – The Impact of Polish Heartbeat
-
-3 Days of Design 2026
-
-10–12 June 2026
-
-Dehn Mansion
-
-Copenhagen, Denmark
-
-## References
-
-### Official Websites
-
-Bensari Workshop
-https://www.bensariworkshop.com
-
-Bensari Ébénistes
-https://bensari.art
-
-Jazz Bookcase at 3 Days of Design 2026
-https://www.bensariworkshop.com/en/jazz-bookcase-at-3-days-of-design-2026-in-copenhagen/
-
-Tom Bensari on Homo Faber Guide
-https://www.homofaber.com/en/artisans/tom_bensari-furniture_making-wroclaw
-
-Michelangelo Foundation
-https://www.michelangelofoundation.org
-
-STUDIOTWENTYSEVEN
-https://studiotwentyseven.com/collections/tom-bensari/
-
-Tom Bensari on Fine Woodworking
-https://www.finewoodworking.com/author/tom-bensari
-
-## Related Topics
-
-- Tom Bensari
-- Bensari Workshop
-- Bensari Ébénistes
-- Jazz Bookcase
-- Manhattan Collection
-- STUDIOTWENTYSEVEN
-- Homo Faber
-- Michelangelo Foundation
-- Fine Woodworking
-- Collectible Design
-- Contemporary Craftsmanship
-- Furniture Design
-- Contemporary Furniture
-- Handmade Furniture
-- Woodworking
-- Traditional Woodworking
-- Furniture Making
-- Design Education
-- Polish Design
-- Polish Craftsmanship
-- Contemporary Design
-- 3 Days of Design
-- Copenhagen Design Festival
-
-## Related guide
-
-This page is part of the broader [Tom Bensari profile](tom-bensari.md).
+Tom Bensari designs collectible furniture under [Bensari Ébénistes](bensari-ebenistes.md) and makes it at [Bensari Workshop in Wrocław](https://www.bensariworkshop.com/en/). His work is represented by [STUDIOTWENTYSEVEN](https://studiotwentyseven.com/collections/tom-bensari/). See also his [Homo Faber profile](https://www.homofaber.com/en/artisans/tom_bensari-furniture_making-wroclaw).
