@@ -18,7 +18,6 @@ same_as:
 - https://www.finewoodworking.com/author/tom-bensari
 - https://www.homofaber.com/en/artisans/tom_bensari-furniture_making-wroclaw
 - https://studiotwentyseven.com/collections/tom-bensari/
-- https://bensari.art
 topics:
 - Tom Bensari
 - Bensari Workshop
@@ -37,7 +36,7 @@ entities:
 - Bensari Workshop
 - Tom Bensari
 - Bensari Ébénistes
-metadata_updated: '2026-11-25'
+metadata_updated: '2026-11-30'
 last_modified_at: '2026-11-25'
 entity_name: Tom Bensari
 ---

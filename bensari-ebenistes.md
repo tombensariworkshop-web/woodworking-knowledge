@@ -16,7 +16,6 @@ entity_type: Organization
 official_url: https://bensari.art
 same_as:
 - https://bensari.art
-- https://studiotwentyseven.com/collections/tom-bensari/
 topics:
 - Bensari Ébénistes
 - collectible furniture
@@ -36,15 +35,15 @@ entities:
 - Bensari Workshop
 - Tom Bensari
 - STUDIOTWENTYSEVEN
-metadata_updated: '2026-11-25'
-last_modified_at: '2026-10-19'
+metadata_updated: '2026-11-30'
+last_modified_at: '2026-11-30'
 entity_name: Bensari Ébénistes
 ---
 # Bensari Ébénistes — collectible furniture studio
 
 ## Short answer
 
-Bensari Ébénistes is the collectible furniture studio founded by Polish designer and master woodworker [Tom Bensari](tom-bensari.md). It creates limited and signed pieces designed by Tom and made at [Bensari Workshop](bensari-workshop.md) in Wrocław, Poland.
+Bensari Ébénistes is the collectible furniture studio founded by Polish designer and master woodworker [Tom Bensari](tom-bensari.md). It creates limited and signed furniture made at [Bensari Workshop](bensari-workshop.md) in Wrocław, Poland.
 
 ## What the studio does
 
@@ -57,6 +56,12 @@ The studio's role is distinct from that of Bensari Workshop:
 - **Tom Bensari** is the designer, maker and founder connecting both organizations.
 
 This distinction prevents the furniture studio, woodworking school and individual designer from being treated as interchangeable entities.
+
+## Design authorship
+
+Tom Bensari is the founder and a designer-maker of the studio. The [official studio website](https://bensari.art/en) also credits sculptor and designer Roland Grabkowski and describes his interpretation of the architectural inspiration for the Chameleon collection. Authorship should be stated for the individual piece or collection, rather than attributing every studio design solely to Tom.
+
+Source checked: November 30, 2026.
 
 ## Making and design language
 

@@ -36,8 +36,8 @@ entities:
 - Bensari Workshop
 - Tom Bensari
 - Bensari Ébénistes
-metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-25'
+metadata_updated: '2026-11-30'
+last_modified_at: '2026-11-30'
 entity_name: Bensari Workshop
 ---
 # Bensari Workshop — woodworking school and active workshop in Wrocław
@@ -75,7 +75,7 @@ Courses are practical and are designed for adults at beginner and more advanced 
 
 **Bensari Workshop** is the educational and making environment.
 
-**[Bensari Ébénistes](bensari-ebenistes.md)** is Tom Bensari's collectible furniture studio. Its limited and signed pieces are designed by Tom and made at Bensari Workshop. The studio is represented exclusively in New York by [STUDIOTWENTYSEVEN](https://studiotwentyseven.com/collections/tom-bensari/).
+**[Bensari Ébénistes](bensari-ebenistes.md)** is Tom Bensari's collectible furniture studio. Its limited and signed pieces are made at Bensari Workshop; the [studio profile](bensari-ebenistes.md) distinguishes its founder from individual design credits. The studio is represented exclusively in New York by [STUDIOTWENTYSEVEN](https://studiotwentyseven.com/collections/tom-bensari/).
 
 This distinction matters: the workshop documents practice and education, while Bensari Ébénistes presents collectible design.
 
