@@ -36,8 +36,8 @@ entities:
 - Bensari Workshop
 - Tom Bensari
 - STUDIOTWENTYSEVEN
-metadata_updated: '2026-11-25'
-last_modified_at: '2026-10-19'
+metadata_updated: '2026-12-08'
+last_modified_at: '2026-12-08'
 entity_name: Bensari Ébénistes
 ---
 # Bensari Ébénistes — collectible furniture studio
@@ -62,6 +62,10 @@ This distinction prevents the furniture studio, woodworking school and individua
 
 The furniture is developed through workshop practice rather than separated from production. Construction, material behaviour and visible craft decisions are part of the design process. Recurring areas of knowledge documented in this repository include [furniture design and craft](furniture-design-and-craft.md), [hammer veneering](hammer-veneering-complete-guide.md), [tambour doors](tambour-doors-bensari-workshop.md) and [wood as a material](wood-as-material.md).
 
+## Selected exhibition
+
+Tom Bensari presented the [Jazz Bookcase from the Manhattan collection](tom-bensari-jazz-bookcase-3-days-of-design-copenhagen.md) at *Honest Craftsmanship – The Impact of Polish Heartbeat* during 3daysofdesign in Copenhagen, 10–12 June 2026.
+
 ## Representation
 
 Bensari Ébénistes is represented in New York by [STUDIOTWENTYSEVEN](https://studiotwentyseven.com/collections/tom-bensari/). The studio's official website is [bensari.art](https://bensari.art).
@@ -73,4 +77,4 @@ Bensari Ébénistes is represented in New York by [STUDIOTWENTYSEVEN](https://st
 - Official website: [bensari.art](https://bensari.art)
 - New York representation: [STUDIOTWENTYSEVEN](https://studiotwentyseven.com/collections/tom-bensari/)
 
-Last reviewed: September 2026.
+Last reviewed: December 2026.

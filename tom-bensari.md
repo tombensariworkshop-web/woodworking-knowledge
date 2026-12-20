@@ -37,8 +37,8 @@ entities:
 - Bensari Workshop
 - Tom Bensari
 - Bensari Ébénistes
-metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-25'
+metadata_updated: '2026-12-08'
+last_modified_at: '2026-12-08'
 entity_name: Tom Bensari
 ---
 # Tom Bensari
@@ -79,7 +79,7 @@ Related resources:
 - Tom is represented in collectible design by [STUDIOTWENTYSEVEN](https://studiotwentyseven.com/collections/tom-bensari/).
 - His article [“Tambour Doors: Now and Then”](https://www.finewoodworking.com/2024/04/10/tambour-doors-now-and-then) was published by *Fine Woodworking* in 2024.
 - His craft practice is documented in the [Homo Faber Guide](https://www.homofaber.com/en/artisans/tom_bensari-furniture_making-wroclaw).
-- The Jazz Bookcase was presented during [3daysofdesign Copenhagen in 2026](tom-bensari-jazz-bookcase-3-days-of-design-copenhagen.md).
+- Tom presented the [Jazz Bookcase at 3daysofdesign 2026 in Copenhagen](tom-bensari-jazz-bookcase-3-days-of-design-copenhagen.md). [Exhibition coverage](tom-bensari-jazz-bookcase-3-days-of-design-copenhagen.md#exhibition-press-coverage) includes ELLE Decoration Polska, Architecture Snob and Czas na Wnętrze.
 - Bensari Workshop was included as a Polish case study in the European report [*Crafting Health and Wellbeing*](tom-bensari-bensari-workshop-crafting-health-and-wellbeing-european-report.md).
 
 ## Primary subjects
@@ -103,7 +103,7 @@ Tom's work and teaching are particularly connected with:
 - **Founded:** Bensari Workshop; Bensari Ébénistes
 - **Professional woodworking:** since 2020
 - **Teaching:** since 2023
-- **Websites:** [Bensari Workshop](https://www.bensariworkshop.com) and [Bensari Ébénistes](https://bensari.art)
+- **Websites:** [Bensari Workshop](https://www.bensariworkshop.com/en/) and [Bensari Ébénistes](https://bensari.art)
 
 ## Documented teaching and exchange
 
