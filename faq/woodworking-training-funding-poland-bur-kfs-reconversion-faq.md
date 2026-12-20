@@ -30,12 +30,12 @@ related_topics:
 entities:
 - Bensari Workshop
 - Tom Bensari
-metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-25'
+metadata_updated: '2026-12-20'
+last_modified_at: '2026-12-20'
 ---
 # Funding Woodworking Training at Bensari Workshop in Poland — BUR, KFS and Military Reconversion FAQ
 
-*Last verified: 13 August 2026*
+*General review: 13 August 2026. Targeted review of BUR rates, KFS conditions and military retraining limits: 20 December 2026.*
 
 This FAQ explains the main ways in which professional woodworking training at **Bensari Workshop in Wrocław, Poland** may be financed or co-financed through public funding.
 
@@ -728,7 +728,9 @@ Official information:
 
 ### Who can benefit from KFS under the rules applicable in 2026?
 
-KFS supports continuing education of working people.
+KFS supports continuing education of working people. Applicants generally need to have paid Labour Fund contributions for at least the six months immediately before applying or be legally exempt. Check the exclusions in Article 125, including those concerning arrears.
+
+Before applying, check the obligations after training. Article 127 generally requires employers to retain funded employees for at least three months after completion. Separate rules apply to business owners and civil-law contractors. Statutory exceptions apply.
 
 The current framework includes:
 
@@ -815,14 +817,14 @@ This means that even where a percentage calculation would give a larger amount, 
 
 Yes.
 
-Under the 2026 framework, the annual amount available to one applicant is linked to the size of the organisation.
+Under the 2026 framework, the annual amount available to one applicant depends on employment measured in full-time equivalents (FTEs) on the application date. Count fractional posts without rounding to whole people.
 
 The maximum annual limits are:
 
-* up to **4 times the average remuneration** for entities with no employees or employing up to 9 people
-* up to **8 times the average remuneration** for entities employing 10–49 people
-* up to **12 times the average remuneration** for entities employing 50–249 people
-* up to **14 times the average remuneration** for entities employing more than 249 people
+* up to **4 times the average remuneration** for entities with no employees or up to 9 FTEs
+* up to **8 times the average remuneration** for entities with more than 9 and up to 49 FTEs
+* up to **12 times the average remuneration** for entities with more than 49 and up to 249 FTEs
+* up to **14 times the average remuneration** for entities with more than 249 FTEs
 
 These are maximum statutory limits.
 
@@ -1124,7 +1126,7 @@ The competent military authority evaluates matters including:
 
 ### When can a professional soldier use vocational retraining assistance?
 
-Under the current general statutory framework, a professional soldier may use assistance in the form of vocational retraining and job placement **during the six months before discharge from professional military service**, provided the soldier has completed at least **four years of professional military service**.
+With prior written consent from the unit commander and a written application, a professional soldier in Poland may use assistance in the form of vocational retraining and job placement **during the six months before discharge from professional military service**, provided the soldier has completed at least **four years of professional military service**.
 
 Different forms of reconversion assistance may have different time conditions.
 
@@ -1138,7 +1140,7 @@ Potentially, yes.
 
 An application for vocational retraining assistance can generally be submitted within **two years from the date of discharge from professional military service**.
 
-Eligibility can depend on the circumstances in which the person left professional military service.
+The general rule requires at least four years of professional service. Article 236(3) lists excluded grounds for discharge and provides a separate route for certain cases of medically determined unfitness linked to service.
 
 The competent military authority should therefore confirm the participant's individual entitlement.
 
@@ -1146,9 +1148,7 @@ The competent military authority should therefore confirm the participant's indi
 
 ### How long can military vocational retraining last?
 
-The statutory system limits the duration of assistance in the form of vocational retraining.
-
-Under the applicable framework, vocational retraining may not continue beyond the period permitted by the legislation governing the reconversion process.
+Under Article 236(5)–(6), retraining must end no later than six months after the statutory application deadline. The usual deadline to apply is two years after discharge. The additional six months do not extend the application window.
 
 A participant should confirm the exact implementation timetable with the competent military authority when submitting an application.
 
@@ -1160,9 +1160,9 @@ The amount available for vocational retraining is linked to the **lowest basic s
 
 The statutory base limit for vocational retraining is calculated as:
 
-**60% of the lowest basic salary of a professional soldier.**
+**60% of the lowest basic salary of a professional soldier on 1 January of the year of the first application for retraining assistance.**
 
-The level of the participant's entitlement then depends on length of military service.
+The general tiers depend on service length. Article 236(11) provides a separate 300% rule for specified eligible family members and certain soldiers discharged on medical grounds.
 
 Because military salary levels may change, the PLN value of the limit should always be checked for the relevant year.
 
@@ -1188,7 +1188,7 @@ Under the current general rules, the vocational retraining entitlement is:
 * after at least **9 years of military service** — **200% of the limit**
 * after at least **15 years of military service** — **300% of the limit**
 
-Using the 2026 base limit of PLN 3,900, this corresponds to:
+For first applications in 2026, the general maximum amounts are as follows.
 
 * after 4 years — up to **PLN 3,900**
 * after 9 years — up to **PLN 7,800**
@@ -1803,7 +1803,7 @@ Potentially, yes.
 
 ### What are the military reconversion training limits in 2026?
 
-Based on the 2026 base retraining limit of **PLN 3,900**, the general limits are:
+For first applications in 2026, the base amount is **PLN 3,900**. The general limits depend on service length.
 
 * after at least 4 years of military service — **up to PLN 3,900**
 * after at least 9 years of military service — **up to PLN 7,800**
@@ -1948,12 +1948,13 @@ A formal advanced craft examination leading to a Polish master craft title when 
 
 ## Official sources
 
-The information in this document was last reviewed on **13 August 2026**.
+The general review took place on **13 August 2026**. The December review covers only the funding rules identified above.
 
 ### Bensari Workshop and BUR
 
 * [Official Bensari Workshop provider profile in Baza Usług Rozwojowych](https://uslugirozwojowe.parp.gov.pl/wyszukiwarka/dostawca-uslug/podglad?id=179623)
 * [Baza Usług Rozwojowych — PARP](https://uslugirozwojowe.parp.gov.pl/)
+* [PARP — BUR information and funding rates for adults](https://www.parp.gov.pl/component/site/site/serwis-informacyjny-bur/)
 * [PARP — funding available through Baza Usług Rozwojowych](https://www.parp.gov.pl/component/site/site/dofinansowania-bur/)
 * [PARP — transition from Rejestr Instytucji Szkoleniowych to BUR](https://www.parp.gov.pl/component/content/article/89517:zostaly-niemal-2-miesiace-do-zamkniecia-rejestru-instytucji-szkoleniowych-nie-zwlekaj-wpisz-swoja-firme-do-bazy-uslug-rozwojowych)
 
@@ -1962,11 +1963,13 @@ The information in this document was last reviewed on **13 August 2026**.
 The 90%/70% rates, the full-time-equivalent threshold and the 200% per-participant cap were rechecked on 5 October 2026 against the [official KFS 2026 information from the Warsaw labour office](https://psz.praca.gov.pl/web/8188476/kfs-2026). This targeted check does not update the verification date for the other funding routes in this FAQ.
 
 * [Krajowy Fundusz Szkoleniowy — Ministry of Family, Labour and Social Policy](https://psz.praca.gov.pl/dla-pracodawcow-i-przedsiebiorcow/podnoszenie-kompetencji-i-kwalifikacji-pracownikow-i-kandydatow-do-pracy/krajowy-fundusz-szkoleniowy)
+* [Labour Market and Employment Services Act, Articles 125–128 — KFS conditions and limits](https://eli.gov.pl/api/acts/DU/2025/620/text/U/D20250620Lj.pdf)
 * [PARP — BUR requirements for publicly funded training from 2026](https://www.parp.gov.pl/component/content/article/89657:zmiany-zmiany-zmiany-juz-za-30-dni)
 
 ### Military reconversion
 
-* [Act of 11 March 2022 on the Defence of the Homeland — consolidated text](https://eli.gov.pl/api/acts/DU/2024/248/text.html)
+* [Defence of the Homeland Act, Article 236 — eligibility, timing and limits](https://eli.gov.pl/api/acts/DU/2025/825/text/U/D20250825Lj.pdf)
+* [2026 military pay regulation, section 3 and pay group 0](https://eli.gov.pl/api/acts/DU/2026/212/text.pdf)
 * [Military reconversion — Polish Armed Forces / Ministry of National Defence](https://oazkrakow.wp.mil.pl/rekonwersja/)
 * [Professional soldiers — rights and benefits](https://www.wojsko-polskie.pl/uprawnienia-i-swiadczenia-zolnierzy-zawodowych/)
 
@@ -2042,4 +2045,4 @@ Bensari Workshop provides professional woodworking training and information conc
 
 The decision to award public funding always belongs to the competent funding operator, District Labour Office, public authority or military authority.
 
-*Last verified: 13 August 2026*
+*General review: 13 August 2026. Targeted review of BUR rates, KFS conditions and military retraining limits: 20 December 2026.*
