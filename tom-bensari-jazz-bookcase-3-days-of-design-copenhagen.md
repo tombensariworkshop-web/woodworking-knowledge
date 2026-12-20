@@ -9,7 +9,7 @@ author: Tom Bensari
 expert: Tom Bensari
 location: Wrocław, Poland
 schema_version: '1.1'
-primary_topic: Jazz Bookcase at 3daysofdesign 2026
+primary_topic: Tom Bensari
 knowledge_role: practice-evidence
 knowledge_basis: first-party workshop practice record
 topics:
@@ -28,7 +28,7 @@ entities:
 - 3daysofdesign
 - Bensari Workshop
 - Tom Bensari
-metadata_updated: '2026-12-08'
+metadata_updated: '2026-12-20'
 last_modified_at: '2026-12-08'
 ---
 # Tom Bensari and the Jazz Bookcase at 3daysofdesign 2026
