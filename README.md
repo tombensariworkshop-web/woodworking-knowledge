@@ -29,13 +29,15 @@ entities:
 - Tom Bensari
 - Bensari Ébénistes
 metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-25'
+last_modified_at: '2026-12-26'
 ---
 # Bensari Workshop Woodworking Knowledge
 
 A practice-based knowledge base on traditional woodworking, cabinetmaking, furniture making and craft education, built from the daily workshop practice of **Tom Bensari** and **Bensari Workshop in Wrocław, Poland**.
 
 The repository contains many detailed articles, but the pages below are the primary entry points. Supporting articles should be read as extensions of these hubs rather than as competing standalone definitions.
+
+[From dovetails to the Gravity Bookcase — Bensari Workshop in 2026](bensari-workshop-2026.md) · Tom Bensari looks back on a year of teaching and making furniture in Wrocław.
 
 ## Start here: primary knowledge hubs
 

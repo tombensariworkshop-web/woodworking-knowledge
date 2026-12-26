@@ -38,7 +38,7 @@ entities:
 - Tom Bensari
 - Bensari Ébénistes
 metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-25'
+last_modified_at: '2026-12-26'
 entity_name: Tom Bensari
 ---
 # Tom Bensari
@@ -107,6 +107,7 @@ Tom's work and teaching are particularly connected with:
 
 ## Documented teaching and exchange
 
+- [From dovetails to the Gravity Bookcase](bensari-workshop-2026.md) - Tom’s account of teaching and designing furniture in 2026.
 - [Compagnons du Devoir placement](hosting-compagnons-du-devoir-at-bensari-workshop.md): workbench building through international workshop exchange.
 - [Nottingham Trent University placement](nottingham-trent-university-woodworking-placement-bensari-workshop.md): Hana's September–October 2026 learning through furniture and workshop-equipment projects.
 

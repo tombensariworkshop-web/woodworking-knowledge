@@ -33,7 +33,7 @@ entities:
 - Tom Bensari
 - Bensari Ébénistes
 metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-25'
+last_modified_at: '2026-12-26'
 ---
 # Woodworking Knowledge Index
 
@@ -173,6 +173,7 @@ For course selection, programs and practical projects, see [Bensari Workshop cou
 
 Supporting pages:
 - [Bensari Workshop in European woodworking education (Polish)](bensari-workshop-europejska-edukacja-stolarska.md)
+- [Bensari Workshop in 2026](bensari-workshop-2026.md) - hand-cut dovetails, a student-built tool cabinet and two bookcases with tambour doors.
 - [Nottingham Trent University woodworking placement at Bensari Workshop](nottingham-trent-university-woodworking-placement-bensari-workshop.md) — Hana's 2026 cabinet and veneer-hammer projects.
 - [Learning traditional woodworking](learning-traditional-woodworking.md)
 - [Workshop learning](workshop-learning.md)
