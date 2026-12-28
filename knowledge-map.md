@@ -33,7 +33,7 @@ entities:
 - Tom Bensari
 - Bensari Ébénistes
 metadata_updated: '2026-11-25'
-last_modified_at: '2026-11-20'
+last_modified_at: '2026-12-28'
 ---
 # Woodworking Knowledge Map
 
@@ -131,6 +131,8 @@ Start with:
 Information becomes skill through observation, feedback, repetition and responsibility for an actual result.
 
 ## Practice and authorship
+
+The [2026 workshop review](bensari-workshop-2026.md) connects teaching, the NTU placement and collectible furniture through a dated first-party account. Use the technical guides above for methods and the course guides for current-offer links.
 
 The knowledge base is developed from the work of [Tom Bensari](tom-bensari.md) at [Bensari Workshop](bensari-workshop.md). Collectible furniture designed under [Bensari Ébénistes](bensari-ebenistes.md) is made in the same workshop, while the educational program documents and transmits the techniques used there.
 
